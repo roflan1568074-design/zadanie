@@ -1,0 +1,17 @@
+{
+  "count": 1000,
+  "rejected_count": 0,
+  "minimum": -9964,
+  "maximum": 9989,
+  "sum": -126565,
+  "sample_standard_deviation": 5737.840083393541,
+  "mean": -126.565,
+  "median": -267.0,
+  "duplicate_occurrences_after_first": 30,
+  "distinct_values_repeated": 30,
+  "items_in_repeated_groups": 60,
+  "seed": 2026,
+  "numpy_version": "2.3.5",
+  "pandas_version": "3.0.1",
+  "matplotlib_version": "3.11.2"
+}
